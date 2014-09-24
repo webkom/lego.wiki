@@ -4,6 +4,7 @@ lego/
   lego/
     app/
       events/
+        migrations/
         api.py
         models.py
         test_api.py

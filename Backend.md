@@ -4,7 +4,9 @@ lego/
   lego/
     app/
       events/
+        api.py
         models.py
+        test_api.py
         test_models.py
         urls.py
       ...
@@ -44,4 +46,4 @@ Do NOT use `from models import Event`.
 
 ## Models
 
-All m
+All models should inherit [BasisModel]()

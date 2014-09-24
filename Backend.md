@@ -1,0 +1,20 @@
+## Folder structure
+```
+lego/
+  lego/
+    app/
+      events/
+      ...
+    users/
+    utils/
+    settings/
+    urls.py
+    wsgi.py
+  requirements/
+    base.txt
+    prod.txt
+    ...
+  .frigg.yml
+  Makefile
+  tox.ini
+```

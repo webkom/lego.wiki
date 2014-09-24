@@ -4,10 +4,14 @@ lego/
   lego/
     app/
       events/
+        models.py
+        test_models.py
+        urls.py
       ...
     users/
     utils/
     settings/
+    templates/
     urls.py
     wsgi.py
   requirements/
@@ -37,3 +41,7 @@ from lego.utils import ice_cream
 from .models import Event
 ```
 Do NOT use `from models import Event`.
+
+## Models
+
+All m

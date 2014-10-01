@@ -1,0 +1,26 @@
+```
+lego/
+  lego/
+    app/
+      events/
+        migrations/
+        api.py
+        models.py
+        test_api.py
+        test_models.py
+        urls.py
+      ...
+    users/
+    utils/
+    settings/
+    templates/
+    urls.py
+    wsgi.py
+  requirements/
+    base.txt
+    prod.txt
+    ...
+  .frigg.yml
+  Makefile
+  tox.ini
+```

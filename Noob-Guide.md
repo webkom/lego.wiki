@@ -138,25 +138,16 @@ Because the files are only available to members of the GitHub project, we first 
 
 1. Open your terminal, and navigate to your root folder by typing “cd”.  
 2. Navigate as such: 
-
    $ cd .ssh/
-
 If the .ssh/ folder doesn’t exist on your computer, create it first:
-
    $ mkdir .ssh/
-
-1. Enter the following command to generate your SSH key. Note that you might have to re-type the “” signs inside the console.  
-
+3. Enter the following command to generate your SSH key. Note that you might have to re-type the “” signs inside the console.  
    $ ssh-keygen -t rsa -b 4096 -C "[your_email@example.com](mailto:your_email@example.com)"
-
 Replace the dummy mail with the one you use on GitHub.
-
-1. Enter the following command to print the SSH key you just made: 
-
+4. Enter the following command to print the SSH key you just made: 
    $ cat id_rsa.pub
-
-1. Copy the huge block of text you just printed. It should start with “ssh-rsa” and end with your e-mail.  
-2. Log in to GitHub.com, and navigate to Settings &gt; SSH key for your user. Create a new key with some title (i.e. which computer you’re on) and paste the SSH key into the appropriate field.  
+5. Copy the huge block of text you just printed. It should start with “ssh-rsa” and end with your e-mail.  
+6. Log in to GitHub.com, and navigate to Settings &gt; SSH key for your user. Create a new key with some title (i.e. which computer you’re on) and paste the SSH key into the appropriate field.  
   
 
 Congratulations, the first step is done! Your computer is validated with GitHub, and you have access to all the files and folder there. 
@@ -226,14 +217,10 @@ Almost there! All that remains now is to install and run the server. As scary as
   
 
 1. Navigate to the lego-webapp folder, and type the following: 
-
    $ npm install
-
-1. Once the install is complete, you’re done! Start the server as such:  
-
+2. Once the install is complete, you’re done! Start the server as such:  
    $ npm start
-
-1. Open your browser and type the following in the adress line: localhost:3000 
+3. Open your browser and type the following in the adress line: localhost:3000 
 
 And that’s it! Now you should hopefulyy see everything the front-end is able to dislpay without any content from the back-end. The terminal windows needs to be kept open for the server to keep running. If you would like to stop the server without closing the terminal, simply press Ctrl+C. Whenever you want to start the server, simply navigate to the lego-webapp folder and type npm start.
 
@@ -272,11 +259,8 @@ We download the files in exactly the same way we did for the front end
 
 1. Make a folder that you want your files to reside in. If you made a “webkom” folder for your front end files, you could choose that one. 
 2. We use git for all of our projects, and if you don’t already have it installed, type the following: 
-
    $ sudo apt-get install git
-
-1. Navigate to the folder you created earlier using cd-commands, and type the following to download all the back-end files:  
-
+3. Navigate to the folder you created earlier using cd-commands, and type the following to download all the back-end files:  
    $ git clone [git@github.com](mailto:git@github.com):webkom/lego.git
 
   

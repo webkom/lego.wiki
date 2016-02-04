@@ -146,11 +146,12 @@ Because the files are only available to members of the GitHub project, we first 
 
 1. Open your terminal, and navigate to your root folder by typing “cd”.  
 2. Navigate as such: 
-
    $ cd .ssh/
+
 If the .ssh/ folder doesn’t exist on your computer, create it first:
 
    $ mkdir .ssh/
+
 3. Enter the following command to generate your SSH key. Note that you might have to re-type the “” signs inside the console.  
 
    $ ssh-keygen -t rsa -b 4096 -C "[your_email@example.com](mailto:your_email@example.com)"

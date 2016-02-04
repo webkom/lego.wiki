@@ -138,14 +138,22 @@ Because the files are only available to members of the GitHub project, we first 
 
 1. Open your terminal, and navigate to your root folder by typing “cd”.  
 2. Navigate as such: 
+
    $ cd .ssh/
+
 If the .ssh/ folder doesn’t exist on your computer, create it first:
+
    $ mkdir .ssh/
+
 3. Enter the following command to generate your SSH key. Note that you might have to re-type the “” signs inside the console.  
+
    $ ssh-keygen -t rsa -b 4096 -C "[your_email@example.com](mailto:your_email@example.com)"
+
 Replace the dummy mail with the one you use on GitHub.
 4. Enter the following command to print the SSH key you just made: 
+
    $ cat id_rsa.pub
+
 5. Copy the huge block of text you just printed. It should start with “ssh-rsa” and end with your e-mail.  
 6. Log in to GitHub.com, and navigate to Settings &gt; SSH key for your user. Create a new key with some title (i.e. which computer you’re on) and paste the SSH key into the appropriate field.  
   
@@ -208,7 +216,7 @@ but this shouldn’t be necessary. You now also have nodejs available, which you
   
   
 
-Setting up and running the server
+### Setting up and running the server
 
   
 

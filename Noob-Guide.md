@@ -242,6 +242,7 @@ The whole point of our back-end is to handle communication with the database. Wi
 We’ll now use a program called postgresql, which severely lessens the amount of database interaction we have to do. In this step we will be giving commands to postgresql directly instead of the usual terminal input, so keep that in mind.
 
 1. Postgres:
+
    a. We start giving commands to postgres like this:
 
    `$ sudo su postgres`
@@ -264,7 +265,7 @@ We’ll now use a program called postgresql, which severely lessens the amount o
 
    `$ make development`
 
-This will amongst other things install Django, which is the library we write our entire back-end code in.
+   This will amongst other things install Django, which is the library we write our entire back-end code in.
 
 4. Almost there! We’ve done almost everything we need to, but one command not including in make development is this one, which loads the initial settings of the project:
 

@@ -12,7 +12,7 @@ Last updated 29.01.2016
 ## Short versions (Full guide below)
 ## Front end
 ### SSH key
-1. `$ cd
+1. `$ cd`
 2. `$ cd .ssh/ (mkdir .ssh/ if needed)`
 3. `$ ssh-keygen -t rsa -b 4096 -C "[your_email@example.com](mailto:your_email@example.com)"`
 4. `$ cat id_rsa.pub`

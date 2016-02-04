@@ -49,10 +49,10 @@ Last updated 29.01.2016
 
 ### Database with postgresql
 1. `$ sudo su postgres`
-2. `$ createuser --superuser &lt;yourname&gt;`
-3. `$ createdb &lt;yourname&gt;`
+2. `$ createuser --superuser <YourName>`
+3. `$ createdb <YourName>`
 4. CTRL+D
-5. `$ psql -c “CREATE DATABASE &lt;dittnavn&gt;”`
+5. `$ psql -c “CREATE DATABASE <YourName>`
 6. `$ make development`
 7. `$ python manage.py load_fixtures`
 8. `$ python manage.py runserver`
@@ -247,11 +247,11 @@ We’ll now use a program called postgresql, which severely lessens the amount o
 
 2. Until you press CTRL+D, you will now be issuing commands through postgres. Crease a database user for yourself with admin right as such:
 
-   `$ createuser --superuser &lt;yourname&gt;`
+   `$ createuser --superuser <YourName>`
 
 3. Make a database “shell” like this:
 
-   `$ createdb &lt;yourname&gt;`
+   `$ createdb <YourName>`
 
 4. CTRL+D to exit postgres.
 
@@ -304,6 +304,6 @@ In addition, setting up the database for the back-end is slightly different. Onc
 
 And follow the guide there on how to get postgres running. It should be as simple as copypasting a few terminal commands. Once you’re done, type
 
-   `$ createdb &lt;YOURNAME&gt;`
+   `$ createdb <YourName>`
 
 And then continue following the Linux guide starting with `$ make development`

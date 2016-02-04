@@ -334,42 +334,43 @@ The whole point of our back-end is to handle communication with the database. Wi
 
   
 
-1. We’ll now use a program called postgresql, which severely lessens the amount of database interaction we have to do. In this step we will be giving commands to postgresql directly instead of the usual terminal input, so keep that in mind.  
-    1. We start giving commands to postgres like this: 
+We’ll now use a program called postgresql, which severely lessens the amount of database interaction we have to do. In this step we will be giving commands to postgresql directly instead of the usual terminal input, so keep that in mind.  
+
+1. We start giving commands to postgres like this: 
 
    $ sudo su postgres
 
-1. Until you press CTRL+D, you will now be issuing commands through postgres. Crease a database user for yourself with admin right as such: 
+2. Until you press CTRL+D, you will now be issuing commands through postgres. Crease a database user for yourself with admin right as such: 
 
    $ createuser --superuser &lt;yourname&gt;
 
-1. Make a database “shell” like this:  
+3. Make a database “shell” like this:  
 
    $ createdb &lt;yourname&gt;
 
-    1. CTRL+D to exit postgres. 
+4. CTRL+D to exit postgres. 
 
-1. Now we can make the actual database we’re going to use with psql, using postgres’ “shell” and your superuser that we just made: 
+Now we can make the actual database we’re going to use with psql, using postgres’ “shell” and your superuser that we just made: 
 
    $ psql -c “CREATE DATABASE &lt;dittnavn&gt;”
 
-1. Even though we’ve now made our database, there are a lot of things that still need to be install, configured and set up. Luckily for us, almost all of the commands we would have to run have been saved to a script, which we can run by typing the following: 
+Even though we’ve now made our database, there are a lot of things that still need to be install, configured and set up. Luckily for us, almost all of the commands we would have to run have been saved to a script, which we can run by typing the following: 
 
    $ make development
 
 This will amongst other things install Django, which is the library we write our entire back-end code in.
 
-1. Almost there! We’ve done almost everything we need to, but one command not including in make development is this one, which loads the initial settings of the project: 
+Almost there! We’ve done almost everything we need to, but one command not including in make development is this one, which loads the initial settings of the project: 
 
     $ python manage.py load_fixtures
 
-1. And that’s it! Now all that’s left is to start the server, which is done as such: 
+And that’s it! Now all that’s left is to start the server, which is done as such: 
 
     $ python manage.py runserver
 
 And your server is up and running! It can be accessed on localhost:8000, but because of our specific configurations you will have to go to 
 
-    localhost:8000/api/v1 
+   localhost:8000/api/v1 
 
 to see any content. Well done!
 

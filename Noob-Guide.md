@@ -35,11 +35,11 @@ Last updated 29.01.2016
 
   
 
-1. $ cd 
-2. $ cd .ssh/ (mkdir .ssh/ if needed) 
-3. $ ssh-keygen -t rsa -b 4096 -C "[your_email@example.com](mailto:your_email@example.com)" 
-4. $ cat id_rsa.pub 
-5. Copy the key from your terminal to GitHub.com (Settings &gt; SSH key) 
+    1. $ cd 
+    2. $ cd .ssh/ (mkdir .ssh/ if needed) 
+    3. $ ssh-keygen -t rsa -b 4096 -C "[your_email@example.com](mailto:your_email@example.com)" 
+    4. $ cat id_rsa.pub 
+    5. Copy the key from your terminal to GitHub.com (Settings &gt; SSH key) 
   
 
 ### Downloading the files
@@ -67,6 +67,14 @@ Last updated 29.01.2016
 1. $ cd lego-webapp  
 2. $ npm install 
 3. $ npm start 
+
+
+
+
+
+
+
+
 
 ## Back end
 
@@ -351,15 +359,15 @@ This will amongst other things install Django, which is the library we write our
 
 1. Almost there! We’ve done almost everything we need to, but one command not including in make development is this one, which loads the initial settings of the project: 
 
-   $ python manage.py load_fixtures
+    $ python manage.py load_fixtures
 
 1. And that’s it! Now all that’s left is to start the server, which is done as such: 
 
-   $ python manage.py runserver
+    $ python manage.py runserver
 
 And your server is up and running! It can be accessed on localhost:8000, but because of our specific configurations you will have to go to 
 
-localhost:8000/api/v1 
+    localhost:8000/api/v1 
 
 to see any content. Well done!
 
@@ -400,32 +408,23 @@ Congratulations, you’re done! If you’ve set up both front-end and back-end c
   
   
 
-OSX
+## OSX
 
   
 
 On OSX, most of the guide is equal to the Linux guide. However, there are some slight differences. First, you need to use homebrew instead of apt-get. To install homebrew, type the following:
 
-1. $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" 
+    $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" 
 
 Once you have homebrew, follow the linux guide, replacing “apt-get install” with “brew install”. Note that some libraries have different names, such as python-pip when using apt-get and only pip when using homebrew. 
 
-  
 
 In addition, setting up the database for the back-end is slightly different. Once you have installed the required packages, type 
 
-  
-
-$ brew info postgres
-
-  
+    $ brew info postgres
 
 And follow the guide there on how to get postgres running. It should be as simple as copypasting a few terminal commands. Once you’re done, type
 
-  
-
-$ createdb &lt;YOURNAME&gt;
-
-  
+    $ createdb &lt;YOURNAME&gt;
 
 And then continue following the Linux guide starting with $ make development

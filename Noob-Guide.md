@@ -298,7 +298,7 @@ On OSX, most of the guide is equal to the Linux guide. However, there are some s
 
    `$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-Once you have homebrew, follow the linux guide, replacing “apt-get install” with “brew install”. Note that some libraries have different names, such as python-pip when using apt-get and only pip when using homebrew.
+Once you have homebrew, follow the linux guide, replacing “apt-get install” with “brew install”. Note that some libraries have different names, such as python-pip when using apt-get changing name to pip when using homebrew.
 
 
 In addition, setting up the database for the back-end is slightly different. Once you have installed the required packages, type

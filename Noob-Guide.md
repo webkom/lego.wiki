@@ -56,6 +56,7 @@ Last updated 04.02.2016
 7. `$ python manage.py load_fixtures`
 8. `$ python manage.py runserver`
 
+Done!
 
 # Full guide
 ## Front End

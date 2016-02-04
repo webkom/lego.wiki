@@ -13,7 +13,7 @@ Last updated 04.02.2016
 ### SSH key
 1. `$ cd`
 2. `$ cd .ssh/ (mkdir .ssh/ if needed)`
-3. `$ ssh-keygen -t rsa -b 4096 -C "[your_email@example.com]"`
+3. `$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 4. `$ cat id_rsa.pub`
 5. Copy the key from your terminal to GitHub.com (Settings > SSH key)
 
@@ -21,7 +21,7 @@ Last updated 04.02.2016
 ### Downloading the files
 1. `$ sudo apt-get install git`
 2. `$ cd <workfolder> `
-3. `$ git clone [git@github.com](mailto:git@github.com):webkom/lego-webapp.git`
+3. `$ git clone git@github.com:webkom/lego-webapp.git`
 
 ### Getting NPM
 1. `$ sudo curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -`
@@ -37,7 +37,7 @@ Last updated 04.02.2016
 ### Downloading the files
 1. `$ sudo apt-get install git (if needed)`
 2. `$ cd <workfolder> `
-3. `$ git clone [git@github.com](mailto:git@github.com):webkom/lego.git`
+3. `$ git clone git@github.com:webkom/lego.git`
 
 ### Virtual environment
 1. `$ sudo apt-get install python3 python3-dev build-essential python-pip libpq-dev postgresql`
@@ -79,7 +79,7 @@ If the .ssh/ folder doesn’t exist on your computer, create it first:
 
 3. Enter the following command to generate your SSH key. Note that you might have to re-type the “” signs inside the console.
 
-   `$ ssh-keygen -t rsa -b 4096 -C "[your_email@example.com](mailto:your_email@example.com)"`
+   `$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 Replace the dummy mail with the one you use on GitHub.
 4. Enter the following command to print the SSH key you just made:
 
@@ -100,7 +100,7 @@ The next step is to downlaod the files from GitHub to your computer.
 
 1. Navigate to the folder you created earlier using cd-commands, and type the following to download all the front-end files (easy, right?):
 
-   `$ git clone [git@github.com](mailto:git@github.com):webkom/lego-webapp.git`
+   `$ git clone git@github.com:webkom/lego-webapp.git`
 
 
 
@@ -183,7 +183,7 @@ We download the files in exactly the same way we did for the front end
 2. We use git for all of our projects, and if you don’t already have it installed, type the following:
    `$ sudo apt-get install git`
 3. Navigate to the folder you created earlier using cd-commands, and type the following to download all the back-end files:
-   `$ git clone [git@github.com](mailto:git@github.com):webkom/lego.git`
+   `$ git clone git@github.com:webkom/lego.git`
 
 
 

@@ -15,12 +15,12 @@ Last updated 04.02.2016
 2. `$ cd .ssh/ (mkdir .ssh/ if needed)`
 3. `$ ssh-keygen -t rsa -b 4096 -C "[your_email@example.com]"`
 4. `$ cat id_rsa.pub`
-5. Copy the key from your terminal to GitHub.com (Settings &gt; SSH key)
+5. Copy the key from your terminal to GitHub.com (Settings > SSH key)
 
 
 ### Downloading the files
 1. `$ sudo apt-get install git`
-2. `$ cd &lt;workfolder&gt; `
+2. `$ cd <workfolder>; `
 3. `$ git clone [git@github.com](mailto:git@github.com):webkom/lego-webapp.git`
 
 ### Getting NPM
@@ -36,7 +36,7 @@ Last updated 04.02.2016
 ## Back end
 ### Downloading the files
 1. `$ sudo apt-get install git (if needed)`
-2. `$ cd &lt;workfolder&gt; `
+2. `$ cd <workfolder>; `
 3. `$ git clone [git@github.com](mailto:git@github.com):webkom/lego.git`
 
 ### Virtual environment
@@ -85,7 +85,7 @@ Replace the dummy mail with the one you use on GitHub.
 
    `$ cat id_rsa.pub`
 5. Copy the huge block of text you just printed. It should start with “ssh-rsa” and end with your e-mail.
-6. Log in to GitHub.com, and navigate to Settings &gt; SSH key for your user. Create a new key with some title (i.e. which computer you’re on) and paste the SSH key into the appropriate field.
+6. Log in to GitHub.com, and navigate to Settings > SSH key for your user. Create a new key with some title (i.e. which computer you’re on) and paste the SSH key into the appropriate field.
 
 
 Congratulations, the first step is done! Your computer is validated with GitHub, and you have access to all the files and folder there.
@@ -256,7 +256,7 @@ We’ll now use a program called postgresql, which severely lessens the amount o
 
 Now we can make the actual database we’re going to use with psql, using postgres’ “shell” and your superuser that we just made:
 
-   `$ psql -c “CREATE DATABASE &lt;dittnavn&gt;”`
+   `$ psql -c “CREATE DATABASE <YourName>”`
 
 Even though we’ve now made our database, there are a lot of things that still need to be install, configured and set up. Luckily for us, almost all of the commands we would have to run have been saved to a script, which we can run by typing the following:
 

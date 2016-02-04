@@ -3,6 +3,11 @@
   
   
   
+![](http://www.thestar.com/content/dam/thestar/life/parent/2011/12/12/smartest_toys_for_kids_can_be_the_simplest/baby_playing_withblocks.jpeg)
+
+
+
+
 
 You want to set up Lego front-end and/or back-end locally on your computer? You ask for help, but they just tell you to check the readme on GitHub which only says “npm install”? Don’t worry, I’ve got you covered: here’s a complete guide on how to go from scratch to a (hopefully) fully functional set-up.
 

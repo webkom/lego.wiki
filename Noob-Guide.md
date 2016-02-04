@@ -11,7 +11,7 @@ You want to set up Lego front-end and/or back-end locally on your computer? You 
   
   
 
-disclaimer: this noob guide was written by a noob. There are probably mistakes everywhere.
+_disclaimer: this noob guide was written by a noob. There are probably mistakes everywhere._
 
   
   

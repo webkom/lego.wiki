@@ -4,7 +4,7 @@ You want to set up Lego front-end and/or back-end locally on your computer? You 
 
 _disclaimer: this noob guide was written by a noob. There are probably mistakes everywhere._
 
-Last updated 29.01.2016
+Last updated 04.02.2016
 
 # Linux
 

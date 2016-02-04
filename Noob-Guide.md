@@ -20,7 +20,7 @@ Last updated 04.02.2016
 
 ### Downloading the files
 1. `$ sudo apt-get install git`
-2. `$ cd <workfolder>; `
+2. `$ cd <workfolder> `
 3. `$ git clone [git@github.com](mailto:git@github.com):webkom/lego-webapp.git`
 
 ### Getting NPM
@@ -36,7 +36,7 @@ Last updated 04.02.2016
 ## Back end
 ### Downloading the files
 1. `$ sudo apt-get install git (if needed)`
-2. `$ cd <workfolder>; `
+2. `$ cd <workfolder> `
 3. `$ git clone [git@github.com](mailto:git@github.com):webkom/lego.git`
 
 ### Virtual environment

@@ -78,7 +78,7 @@ Because the files are only available to members of the GitHub project, we first 
 
    `$ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"`
 
-Replace the dummy mail with the one you use on GitHub.
+   Replace the dummy mail with the one you use on GitHub.
 
 4. Enter the following command to print the SSH key you just made:
 
@@ -99,7 +99,7 @@ The next step is to downlaod the files from GitHub to your computer.
 
    `$ sudo apt-get install git`
 
-1. Navigate to the folder you created earlier using cd-commands, and type the following to download all the front-end files (easy, right?):
+3. Navigate to the folder you created earlier using cd-commands, and type the following to download all the front-end files (easy, right?):
 
    `$ git clone git@github.com:webkom/lego-webapp.git`
 
@@ -122,11 +122,11 @@ Skip this part if you already have NPM installed. NPM is a tool that lets you ma
 
 
 
-The easiest way to install npm is to install together with nodejs, which we just did. If you still dont have npm, type
+   The easiest way to install npm is to install together with nodejs, which we just did. If you still dont have npm, type
 
    `$ sudo apt-get install npm`
 
-but this shouldn’t be necessary. You now also have nodejs available, which you might find handy in plenty of projects.
+   but this shouldn’t be necessary. You now also have nodejs available, which you might find handy in plenty of projects.
 
 
 

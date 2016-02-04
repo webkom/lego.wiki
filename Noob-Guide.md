@@ -148,9 +148,9 @@ If you already have validated your computer with a SSH key, skip this step.
 Because the files are only available to members of the GitHub project, we first have to validate your computer so GitHub knows it can trust you with the files. This is done by generating a so-called SSH key on your computer, and then copypasting that over to your validated user on GitHub.com. 
 1. Open your terminal, and navigate to your root folder by typing “cd”.  
 2. Navigate as such:
-'''
+
    $ cd .ssh/
-'''
+
 If the .ssh/ folder doesn’t exist on your computer, create it first:
 
    $ mkdir .ssh/

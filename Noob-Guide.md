@@ -3,7 +3,7 @@
   
   
   
-![](http://www.thestar.com/content/dam/thestar/life/parent/2011/12/12/smartest_toys_for_kids_can_be_the_simplest/baby_playing_withblocks.jpeg)
+![](http://4.bp.blogspot.com/-qZMocCojvT0/UtUkgGhkjWI/AAAAAAAADno/pFOYXH1psyw/s320/eating+legos.png)
 
 
 

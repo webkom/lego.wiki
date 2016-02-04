@@ -1,7 +1,6 @@
-# Lego noobguide
-![](http://4.bp.blogspot.com/-qZMocCojvT0/UtUkgGhkjWI/AAAAAAAADno/pFOYXH1psyw/s320/eating+legos.png)
-
 You want to set up Lego front-end and/or back-end locally on your computer? You ask for help, but they just tell you to check the readme on GitHub which only says “npm install”? Don’t worry, I’ve got you covered: here’s a complete guide on how to go from scratch to a (hopefully) fully functional set-up.
+
+![](http://4.bp.blogspot.com/-qZMocCojvT0/UtUkgGhkjWI/AAAAAAAADno/pFOYXH1psyw/s320/eating+legos.png)
 
 _disclaimer: this noob guide was written by a noob. There are probably mistakes everywhere._
 

@@ -1,4 +1,4 @@
-Lego noobguide
+# Lego noobguide
 
   
   
@@ -21,17 +21,17 @@ disclaimer: this noob guide was written by a noob. There are probably mistakes e
 
 Last updated 29.01.2016
 
-Linux
+# Linux
 
-Short versions (Full guide below)
-
-  
-
-Front end
+## Short versions (Full guide below)
 
   
 
-SSH key
+## Front end
+
+  
+
+### SSH key
 
   
 
@@ -42,7 +42,7 @@ SSH key
 5. Copy the key from your terminal to GitHub.com (Settings &gt; SSH key) 
   
 
-Downloading the files
+### Downloading the files
 
   
 
@@ -51,7 +51,7 @@ Downloading the files
 3. $ git clone [git@github.com](mailto:git@github.com):webkom/lego-webapp.git 
   
 
-Getting NPM
+### Getting NPM
 
   
 
@@ -60,7 +60,7 @@ Getting NPM
 3. $ sudo apt-get install nodejs 
   
 
-Setting up and running the server
+### Setting up and running the server
 
   
 
@@ -68,12 +68,12 @@ Setting up and running the server
 2. $ npm install 
 3. $ npm start 
 
-Back end
+## Back end
 
   
   
 
-Downloading the files
+### Downloading the files
 
   
 
@@ -82,7 +82,7 @@ Downloading the files
 3. $ git clone [git@github.com](mailto:git@github.com):webkom/lego.git 
   
 
-Virtual environment
+### Virtual environment
 
   
 
@@ -93,7 +93,7 @@ Virtual environment
 5. $ source venv/bin/activate 
   
 
-Database with postgresql
+### Database with postgresql
 
   
 
@@ -107,7 +107,10 @@ Database with postgresql
 8. $ python manage.py runserver 
   
 
-Front End
+# Full guide
+
+
+## Front End
 
   
   
@@ -121,7 +124,7 @@ Our first goal is to copy the actual files down from GitHub onto your computer
   
   
 
-SSH key 
+### SSH key 
 
   
 
@@ -136,21 +139,21 @@ Because the files are only available to members of the GitHub project, we first 
 1. Open your terminal, and navigate to your root folder by typing “cd”.  
 2. Navigate as such: 
 
-$ cd .ssh/
+   $ cd .ssh/
 
 If the .ssh/ folder doesn’t exist on your computer, create it first:
 
-$ mkdir .ssh/
+   $ mkdir .ssh/
 
 1. Enter the following command to generate your SSH key. Note that you might have to re-type the “” signs inside the console.  
 
-$ ssh-keygen -t rsa -b 4096 -C "[your_email@example.com](mailto:your_email@example.com)"
+   $ ssh-keygen -t rsa -b 4096 -C "[your_email@example.com](mailto:your_email@example.com)"
 
 Replace the dummy mail with the one you use on GitHub.
 
 1. Enter the following command to print the SSH key you just made: 
 
-$ cat id_rsa.pub
+   $ cat id_rsa.pub
 
 1. Copy the huge block of text you just printed. It should start with “ssh-rsa” and end with your e-mail.  
 2. Log in to GitHub.com, and navigate to Settings &gt; SSH key for your user. Create a new key with some title (i.e. which computer you’re on) and paste the SSH key into the appropriate field.  
@@ -161,7 +164,7 @@ Congratulations, the first step is done! Your computer is validated with GitHub,
   
   
 
-Downloading the files
+### Downloading the files
 
   
 
@@ -172,11 +175,11 @@ The next step is to downlaod the files from GitHub to your computer.
 1. Make a folder that you want your files to reside in. This could for example be called “webkom”, and you could place your back-end files here too if you intend to set that up later. 
 2. Close your old terminal window and open a new one. We use git for all of our projects, and if you don’t already have it installed, type the following: 
 
-$ sudo apt-get install git
+   $ sudo apt-get install git
 
 1. Navigate to the folder you created earlier using cd-commands, and type the following to download all the front-end files (easy, right?):  
 
-$ git clone [git@github.com](mailto:git@github.com):webkom/lego-webapp.git
+   $ git clone [git@github.com](mailto:git@github.com):webkom/lego-webapp.git
 
   
 
@@ -186,7 +189,7 @@ And that’s it! You now have all the latest front-end files saved locally on yo
   
   
 
-NPM
+### NPM
 
   
 
@@ -197,17 +200,17 @@ Skip this part if you already have NPM installed. NPM is a tool that lets you ma
 1. We start by ensuring that we have all the necessary packages available, and also run an update to minimize the chance of errors: 
   
 
-$ sudo curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -
+   $ sudo curl -sL https://deb.nodesource.com/setup_5.x | sudo -E bash -
 
-$ sudo apt-get update && sudo apt-get -y upgrade
+   $ sudo apt-get update && sudo apt-get -y upgrade
 
-$ sudo apt-get install nodejs
+   $ sudo apt-get install nodejs
 
   
 
 The easiest way to install npm is to install together with nodejs, which we just did. If you still dont have npm, type 
 
-$ sudo apt-get install npm
+   $ sudo apt-get install npm
 
 but this shouldn’t be necessary. You now also have nodejs available, which you might find handy in plenty of projects.
 
@@ -224,11 +227,11 @@ Almost there! All that remains now is to install and run the server. As scary as
 
 1. Navigate to the lego-webapp folder, and type the following: 
 
-$ npm install
+   $ npm install
 
 1. Once the install is complete, you’re done! Start the server as such:  
 
-$ npm start
+   $ npm start
 
 1. Open your browser and type the following in the adress line: localhost:3000 
 
@@ -241,7 +244,7 @@ And that’s it! Now you should hopefulyy see everything the front-end is able t
   
   
 
-Back End
+## Back End
 
   
   
@@ -250,7 +253,7 @@ For the website to be any interesting, it needs content you can add and remove, 
 
   
 
-SSH key 
+### SSH key 
 
   
 
@@ -259,7 +262,7 @@ If you didn’t set up the front end before coming here, you need to validate yo
   
   
 
-Downloading the files
+### Downloading the files
 
   
 
@@ -270,11 +273,11 @@ We download the files in exactly the same way we did for the front end
 1. Make a folder that you want your files to reside in. If you made a “webkom” folder for your front end files, you could choose that one. 
 2. We use git for all of our projects, and if you don’t already have it installed, type the following: 
 
-$ sudo apt-get install git
+   $ sudo apt-get install git
 
 1. Navigate to the folder you created earlier using cd-commands, and type the following to download all the back-end files:  
 
-$ git clone [git@github.com](mailto:git@github.com):webkom/lego.git
+   $ git clone [git@github.com](mailto:git@github.com):webkom/lego.git
 
   
 
@@ -283,7 +286,7 @@ And that’s it! You now have all the latest back-end files saved locally on you
   
   
 
-Virtual environment
+### Virtual environment
 
   
 
@@ -297,18 +300,18 @@ A virtual environment, or venv for short, is roughly explained a simulation of a
 
 1. Before anything else,  we download all of these packages. Some are needed for venv to work properly, some are needed for the local database we’ll be setting up, and others just seem to need to be there. Don’t think too hard about it. 
 
-$ sudo apt-get install python3 python3-dev build-essential python-pip libpq-dev postgresql
+   $ sudo apt-get install python3 python3-dev build-essential python-pip libpq-dev postgresql
 
-$ sudo pip install virtualenv
+   $ sudo pip install virtualenv
 
 1. Navigate to the folder with your back-end files. 
 2. Create your very own virtual environment! 
 
-$ make venv
+   $ make venv
 
 1. “Change user” to your new venv: 
 
-$ source venv/bin/activate
+   $ source venv/bin/activate
 
 All the commands you enter from now on will onlt affect your venv. You need to change your source to this venv, as we call it, every time you want to run the server. 
 
@@ -321,7 +324,7 @@ That’s a lot of progress done! Your venv is up and running, which is where all
   
   
 
-Database - postgresql
+### Database - postgresql
 
   
 
@@ -332,35 +335,35 @@ The whole point of our back-end is to handle communication with the database. Wi
 1. We’ll now use a program called postgresql, which severely lessens the amount of database interaction we have to do. In this step we will be giving commands to postgresql directly instead of the usual terminal input, so keep that in mind.  
     1. We start giving commands to postgres like this: 
 
-$ sudo su postgres
+   $ sudo su postgres
 
 1. Until you press CTRL+D, you will now be issuing commands through postgres. Crease a database user for yourself with admin right as such: 
 
-$ createuser --superuser &lt;yourname&gt;
+   $ createuser --superuser &lt;yourname&gt;
 
 1. Make a database “shell” like this:  
 
-$ createdb &lt;yourname&gt;
+   $ createdb &lt;yourname&gt;
 
     1. CTRL+D to exit postgres. 
 
 1. Now we can make the actual database we’re going to use with psql, using postgres’ “shell” and your superuser that we just made: 
 
-$ psql -c “CREATE DATABASE &lt;dittnavn&gt;”
+   $ psql -c “CREATE DATABASE &lt;dittnavn&gt;”
 
 1. Even though we’ve now made our database, there are a lot of things that still need to be install, configured and set up. Luckily for us, almost all of the commands we would have to run have been saved to a script, which we can run by typing the following: 
 
-$ make development
+   $ make development
 
 This will amongst other things install Django, which is the library we write our entire back-end code in.
 
 1. Almost there! We’ve done almost everything we need to, but one command not including in make development is this one, which loads the initial settings of the project: 
 
-$ python manage.py load_fixtures
+   $ python manage.py load_fixtures
 
 1. And that’s it! Now all that’s left is to start the server, which is done as such: 
 
-$ python manage.py runserver
+   $ python manage.py runserver
 
 And your server is up and running! It can be accessed on localhost:8000, but because of our specific configurations you will have to go to 
 

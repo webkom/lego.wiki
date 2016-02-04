@@ -145,7 +145,8 @@ Because the files are only available to members of the GitHub project, we first 
   
 
 1. Open your terminal, and navigate to your root folder by typing “cd”.  
-2. Navigate as such: 
+2. Navigate as such:
+ 
    $ cd .ssh/
 
 If the .ssh/ folder doesn’t exist on your computer, create it first:
@@ -373,36 +374,7 @@ to see any content. Well done!
 
 Congratulations, you’re done! If you’ve set up both front-end and back-end correctly, you should now be able to see content from the back-end displayed on the frond-end. Happy programming!
 
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
+
   
 
 ## OSX
@@ -411,17 +383,17 @@ Congratulations, you’re done! If you’ve set up both front-end and back-end c
 
 On OSX, most of the guide is equal to the Linux guide. However, there are some slight differences. First, you need to use homebrew instead of apt-get. To install homebrew, type the following:
 
-    $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" 
+   $ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" 
 
 Once you have homebrew, follow the linux guide, replacing “apt-get install” with “brew install”. Note that some libraries have different names, such as python-pip when using apt-get and only pip when using homebrew. 
 
 
 In addition, setting up the database for the back-end is slightly different. Once you have installed the required packages, type 
 
-    $ brew info postgres
+   $ brew info postgres
 
 And follow the guide there on how to get postgres running. It should be as simple as copypasting a few terminal commands. Once you’re done, type
 
-    $ createdb &lt;YOURNAME&gt;
+   $ createdb &lt;YOURNAME&gt;
 
 And then continue following the Linux guide starting with $ make development

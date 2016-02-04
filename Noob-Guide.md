@@ -277,7 +277,7 @@ We’ll now use a program called postgresql, which severely lessens the amount o
 
 And your server is up and running! It can be accessed on localhost:8000, but because of our specific configurations you will have to go to
 
-   localhost:8000/api/v1
+   `localhost:8000/api/v1`
 
 to see any content. Well done!
 
@@ -294,6 +294,7 @@ Congratulations, you’re done! If you’ve set up both front-end and back-end c
 
 
 On OSX, most of the guide is equal to the Linux guide. However, there are some slight differences. First, you need to use homebrew instead of apt-get. To install homebrew, type the following:
+
 
    `$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 

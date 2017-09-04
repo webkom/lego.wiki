@@ -51,8 +51,8 @@ Last updated 04.02.2016
 1. `$ sudo pip install -r requirements/dev.txt`
 
 ### Finishing up
-1. `$ docker-compose up -d`
-2. `$ python manage.py load_fixtures`
+1. `$ docker-compose up -d` (If you don't have Docker, get that)
+2. `$ python manage.py migrate`
 3. `$ python manage.py load_fixtures`
 4. `$ python manage.py runserver`
 

@@ -58,7 +58,7 @@ Last updated 04.02.2016
 
 Done!
 
-# Full guide
+# Full guide (outdated)
 ## Front End
 The front-end consists mainly of the JavaScript files we use to generate the visual part of the website. We use the React library, and almost everything that doesn’t directly interact with databases resides on the front-end. Front-end is much easier to set up than the back end, as we don’t have to set up any local databases. However, most applications won’t be very interesting until we have set up back-end as well as most of the actual content resides on the back-end. Let’s start with front-end, though!
 

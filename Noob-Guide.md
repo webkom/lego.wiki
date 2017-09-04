@@ -30,8 +30,9 @@ Last updated 04.02.2016
 
 ### Setting up and running the server
 1. `$ cd lego-webapp `
-2. `$ npm install`
-3. `$ npm start`
+2. `$ npm install yarn`
+3. `$ yarn install
+4. `$ yarn`
 
 ## Back end
 ### Downloading the files
@@ -46,15 +47,14 @@ Last updated 04.02.2016
 4. `$ make venv`
 5. `$ source venv/bin/activate`
 
-### Database with postgresql
-1. `$ sudo su postgres`
-2. `$ createuser --superuser <YourName>`
-3. `$ createdb <YourName>`
-4. CTRL+D
-5. `$ psql -c “CREATE DATABASE <YourName>`
-6. `$ make development`
-7. `$ python manage.py load_fixtures`
-8. `$ python manage.py runserver`
+### Installing requirements
+1. `$ sudo pip install -r requirements/dev.txt`
+
+### Finishing up
+1. `$ docker-compose up -d`
+2. `$ python manage.py load_fixtures`
+3. `$ python manage.py load_fixtures`
+4. `$ python manage.py runserver`
 
 Done!
 

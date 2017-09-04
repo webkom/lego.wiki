@@ -31,7 +31,7 @@ Last updated 04.02.2016
 ### Setting up and running the server
 1. `$ cd lego-webapp `
 2. `$ npm install yarn`
-3. `$ yarn install
+3. `$ yarn install`
 4. `$ yarn`
 
 ## Back end

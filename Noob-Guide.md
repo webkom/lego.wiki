@@ -52,9 +52,8 @@ Last updated 04.02.2016
 
 ### Finishing up
 1. `$ docker-compose up -d` (If you don't have Docker, get that)
-2. `$ python manage.py migrate`
-3. `$ python manage.py load_fixtures`
-4. `$ python manage.py runserver`
+2. `$ python manage.py initialize_development`
+3. `$ python manage.py runserver`
 
 Done!
 
